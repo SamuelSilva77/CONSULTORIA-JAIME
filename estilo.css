@@ -1,0 +1,268 @@
+@import url('https://fonts.googleapis.com/css2?family=Edu+NSW+ACT+Cursive:wght@400..700&family=Google+Sans+Code:ital,wght@0,300..800;1,300..800&family=Libertinus+Serif:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Noto+Sans+JP:wght@100..900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: "Libertinus Serif", serif;
+}
+
+:root{
+  --roxo: #144365;
+}
+
+header {
+  height: 70px;
+  background-color: var(--roxo);
+  display: flex;
+  justify-content: flex-end;
+  padding-right: 30px;
+  position: relative;
+}
+
+header a {
+  color: white;
+  text-decoration: none;
+  padding: 20px;
+  font-size: 20px;
+  transition: color 1s;
+}
+
+.titulo {
+  position: absolute;
+  left: 30px;
+}
+
+header a:hover{
+  color: #2c8cd4;
+}
+
+.dropbtn{
+  display: none;
+  margin: 0;
+}
+
+.dropdown a{
+  display: inline-block;
+}
+
+.dropdown:hover .dropbtn{
+  display: flex;
+  position: absolute;
+  background-color: var(--roxo);
+  box-shadow: 3px 3px 5px black;
+}
+
+.dropbtn a{
+  font-size: 18px;
+  padding: 7px;
+}
+
+.fundo{
+  height: 800px;
+  background-image: url(img/index_img.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+.timeline{
+  height: 250px;
+  width: 800px;
+  background-color: white;
+  color: #0b2335;
+  display: flex;
+  align-items: center;
+  flex-flow: column;
+}
+
+.consulta{
+  color: var(--roxo);
+  text-decoration: none;
+  font-size: 20px;
+  padding: 15px;
+  border: 1px solid #144365;
+  margin-top: 20px;
+  font-weight: 600;
+  transition: all 0.5s;
+}
+
+.consulta:hover{
+  color: white;
+  background-color: var(--roxo);
+}
+
+.container{
+  display: flex;
+  margin: 0 5% 0 5%;
+  margin-top: 70px;
+}
+
+.container div{
+  flex: 30%;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  flex-flow: column;
+  text-align: center;
+  padding: 0 160px 0 160px;
+}
+
+.projetos p{
+    font-size: 37px;
+    letter-spacing: 2px;
+}
+
+.projetos span{
+    font-size: 20px;
+}
+
+.projetos a{
+  margin-top: 50px;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  color: var(--roxo);
+  border: 1px solid var(--roxo);
+  padding: 15px 30px 15px 30px;
+  transition: 0.4s all;
+}
+
+.projetos a:hover{
+  color: white;
+  background-color: var(--roxo);
+}
+
+.wpp{
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+}
+
+.sobre{
+  height: 600px;
+  background-color: rgba(240, 248, 255, 0.897);
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+  padding: 0 550px;
+  text-align: center;
+}
+
+.sobre h1{
+  color: var(--roxo);
+  letter-spacing: 2px;
+  margin-top: 100px;
+}
+
+.sobre a{
+  border: 1px solid var(--roxo);
+  color: var(--roxo);
+  padding: 15px 35px;
+  font-size: 20px;
+  text-decoration: none;
+  transition: 0.5s;
+  margin-top: 50px;
+}
+
+.sobre a:hover{
+  background-color: var(--roxo);
+  color: white;
+  border: 1px solid black;
+}
+
+.clientes{
+  height: 500px;
+  width: 100%;
+  display: flex;
+  flex-flow: column;
+}
+
+.clientesTitulo{
+  flex: 40%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: var(--roxo);
+  letter-spacing: 3px;
+}
+
+.clientesLogo{
+  flex: 60%;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  justify-content: space-around;
+}
+
+.depoimentos{
+  height: 500px;
+  padding-top: 100px;
+  background-color: rgb(231, 229, 229);
+  display: flex;
+  flex-flow: column;
+  align-items: center;
+}
+
+.depoimentos input{
+  cursor: pointer;
+}
+
+
+
+.depoimentos img{
+  position: absolute;
+}
+
+#proximo{
+  right: -100px;
+  bottom: 75px;
+}
+
+#voltar{
+  left: -100px;
+  bottom: 75px;
+  transform: rotate(180deg);
+}
+
+.depoimentos h1{
+  letter-spacing: 3px;
+  color: var(--roxo);
+}
+
+footer{
+  display: flex;
+  flex-flow: row wrap;
+  height: 400px;
+  background-color: #0e2536;
+  color: white;
+  font-size: 17px;
+  padding-top: 40px;
+}
+
+.contato{
+  flex: 40%;
+}
+
+.menu p:hover{
+  color: rgb(145, 198, 245);
+}
+
+.menu p{
+  width: max-content;
+}
+
+.menu{
+  flex: 35%;
+}
+
+.social{
+  flex: 25%;
+}
+
